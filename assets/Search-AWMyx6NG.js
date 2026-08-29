@@ -1,0 +1,1 @@
+import{f as e,g as t,m as n,y as r}from"./index-B1d7VNYS.js";var i={},a={class:`dm-search`};function o(e,i){return r(),t(`div`,a,[...i[0]||=[n(`header`,{class:`dm-search__header`},[n(`span`,{class:`dm-search__brand`},`Search`)],-1)]])}var s=e(i,[[`render`,o],[`__scopeId`,`data-v-16504f44`]]);export{s as default};
